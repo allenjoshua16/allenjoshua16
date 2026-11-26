@@ -1,6 +1,6 @@
 # Hi, I'm Allen Joshua 👋
 
-### AI Engineer · Agentic Systems · LLM Infrastructure · AI Governance | M.S. Data Science @ UTA
+### Data Analyst · Analytics Engineer · Applied AI | M.S. Data Science @ UTA
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/allen-joshua-264983252)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-1F3864?style=flat&logo=github&logoColor=white)](https://allenjoshua16.github.io/portfolio)
@@ -10,68 +10,52 @@
 
 ## 🧠 About Me
 
-> *Building AI systems that don't just work — but work responsibly, reliably, and at scale.*
+> *Turning data into decisions — with the rigor to back it up.*
 
-I'm a **Master's candidate in Data Science at the University of Texas at Arlington** (graduating December 2026), actively exploring the intersection of **agentic AI systems**,
-**LLM infrastructure**, and **AI governance** through hands-on projects and open source contributions.
+I'm a **Master's candidate in Data Science at the University of Texas at Arlington** (graduating December 2026), working at the intersection of data analytics, applied machine learning, and AI-powered decision systems.
 
-When I'm not in class, I'm building — autonomous agents, RAG pipelines, evaluation frameworks,
-and governance tooling that reflects how I think AI *should* be deployed: reliably, safely, and accountably.
+I'm currently part of a 3-person capstone team partnered with UTA's Office of Information Technology, analyzing 18 months of ServiceNow ticket history to help IT staff route support tickets to the right team faster. My focus is the data foundation — validating records and mapping how the system's fields have changed over time. Alongside coursework, I contribute to open-source tooling for evaluating and monitoring AI systems.
 
 ---
 
 ## 🚀 What I Build
 
-- 🤖 **Autonomous AI Agents** — Multi-step reasoning · Tool use · Memory management · Anthropic Claude API
-- 🔗 **Multi-Agent Orchestration** — LangChain · LangGraph · MCP Servers · CrewAI
-- 📚 **RAG & Knowledge Systems** — FAISS · Chroma · Semantic Search · Embeddings
-- 🛡️ **AI Governance & Safety** — Policy-driven drift detection · Agent trajectory evaluation
-- 🧪 **LLM Evaluation Frameworks** — Benchmarking · Failure mode analysis · Output auditing
-- ⚡ **Production Systems** — FastAPI · Docker · GitHub Actions CI/CD · AWS
+- 📊 **Data Analytics & BI** — SQL, Python, Power BI/Tableau dashboards, KPI tracking, stakeholder reporting
+- 🧪 **Applied Machine Learning** — scikit-learn, TensorFlow, NLP, Vision Transformers
+- 🤖 **Generative AI Workflows** — prompt engineering, multi-provider LLM pipelines, workflow automation (n8n)
+- 🛡️ **AI Governance & Evaluation** — contributing statistical drift checks and evaluation tooling to open-source AI governance projects
+- ⚙️ **Full-Stack Prototyping** — FastAPI/React apps deployed end-to-end (Render, Vercel)
 
 ---
 
 ## 🔬 Core Expertise
 
-- **Agentic AI Systems** — Building autonomous agents that perceive, reason, and act in production workflows using stateful graph-based systems, tool-augmented agents, multi-agent coordination, and memory management.
-- **AI Governance & Policy Enforcement** — Contributing to governance tooling with statistical drift checks, policy-driven monitoring, and flexible agent evaluation workflows.
-- **RAG & Retrieval Systems** — Developing end-to-end RAG pipelines with embedding optimization, chunking strategies, hybrid retrieval, reranking, and vector database management.
+- **Data Analytics & Visualization** — SQL (CTEs, window functions, query optimization), Power BI, Tableau, translating raw datasets into dashboards and decisions.
+- **Applied Machine Learning** — model building and evaluation with scikit-learn and TensorFlow, including computer vision (Vision Transformers) and NLP.
+- **AI Governance & Evaluation** — contributing drift-detection and agent-evaluation tooling to open-source AI governance projects (see below).
 
 ### 📚 What I'm Currently Learning
-- 🔬 **Advanced LLM Evaluation** — red-teaming techniques, failure mode taxonomy,
-  and building gold-standard ground-truth benchmarks for agentic systems
-- 🏗️ **Agent Infrastructure at Scale** — distributed agent orchestration,
-  stateful memory management, and multi-agent coordination patterns
-- 🛡️ **AI Safety & Governance Engineering** — policy enforcement frameworks,
-  model drift detection, bias auditing, and responsible AI deployment practices
-- ⚙️ **MLOps for Agentic Systems** — experiment tracking, model versioning,
-  canary deployments, and observability tooling for LLM-powered applications
+- 🔬 **ServiceNow data analysis** — field-lifecycle auditing and ticket-routing pattern analysis for my capstone
+- 🛡️ **AI evaluation & governance** — model/agent drift detection, evaluation benchmarks
+- ⚙️ **Workflow automation** — building AI-connected automations with low-code tools (n8n)
 
 ### 🎯 What Drives Me
-I believe the next generation of AI won't be defined by how capable models are —
-it will be defined by how **reliably**, **safely**, and **accountably** they operate in the real world.
-That's the problem space I want to work in.
+I believe the most valuable AI work isn't the flashiest — it's the kind that's validated, explainable, and genuinely helps people make better decisions. That's the problem space I want to work in.
 
 ---
 
 ## 🛠️ Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Anthropic Claude](https://img.shields.io/badge/Anthropic_Claude-D97706?style=flat&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-2E7D32?style=flat&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP_Servers-6A1B9A?style=flat&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-FF6F00?style=flat&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
 
 ---
 
@@ -79,9 +63,11 @@ That's the problem space I want to work in.
 
 | 🔗 Project | 📝 Description | 🛠️ Stack |
 |-----------|---------------|---------|
-| [🤖 Autonomous Multi-Agent Research System](https://github.com/allenjoshua16/autonomous-multi-agent-research-system) | Production-grade agentic AI backend with MCP servers, RAG pipelines, LangGraph workflows, Redis caching, PostgreSQL memory, token cost monitoring, and CI/CD | Python · LangChain · LangGraph · Claude API · MCP · FastAPI · Docker · PostgreSQL · Redis · FAISS |
-| [📊 AI Data Storytelling Platform](https://github.com/allenjoshua16/datastory) | 7-stage LLM orchestration pipeline that transforms raw datasets into interactive narratives with deterministic charting and Plotly visualizations | Python · Claude API · LangChain · React · FastAPI · Vite · TailwindCSS · Docker |
-| [🔬 ViT Robustness Lab](https://github.com/allenjoshua16/ViT-Robustness-Lab) | Adversarial robustness evaluation framework for Vision Transformers with SHAP attribution, confidence scoring, and interactive failure analysis | Python · PyTorch · Vision Transformers · SHAP · Deep Learning · Adversarial ML |
+| [🛡️ EdgeAuth](https://github.com/allenjoshua16) | AI-generated image detection pipeline (~98% complete), validated on-device on Qualcomm Snapdragon hardware | Python · Computer Vision |
+| [🔬 ViT Robustness Lab](https://github.com/allenjoshua16/ViT-Robustness-Lab) | Evaluates Vision Transformer robustness against image perturbations with an interactive confidence-visualization interface. Won "Most Novel & Creative Award" | Python · Vision Transformers |
+| [📊 AI Data Storytelling Platform](https://github.com/allenjoshua16/datastory) | Full-stack platform (Python backend, React frontend) that turns a raw dataset into a written narrative report, with automatic fallback across AI providers | Python · React · FastAPI |
+| [🤖 AI Research Agent](https://github.com/allenjoshua16) | n8n workflow: topic/time-period form → AI research → narrated audio → email + Google Sheets log | n8n · Workflow Automation |
+| [💹 Retail Sales Analytics](https://github.com/allenjoshua16/Amazon-Sales-data-analysis) | Relational schema + 25 advanced SQL queries + 5 Power BI dashboards over 99K+ transactions | SQL · Power BI |
 
 ---
 
@@ -89,8 +75,9 @@ That's the problem space I want to work in.
 
 | Project | Contribution | Status |
 |---------|-------------|--------|
-| [Microsoft Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit) | PR #2858 — Data drift governance checks using KS test, PSI, Chi-squared, and policy-driven enforcement | ✅ Submitted |
-| [Google ADK Python](https://github.com/google/adk-python) | Issue #4794 — `ignore_args` support for flexible tool trajectory evaluator comparisons | 🔄 In Progress |
+| [Microsoft Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit/pull/2858) | PR #2858 — data drift governance checks (KS test, PSI, Chi-squared) | ✅ Merged |
+| [Google ADK Python](https://github.com/google/adk-python/issues/4794) | Issue #4794 — `ignore_args` support for tool trajectory evaluation | 🔄 Open |
+| agentrust-io | Invited contributor — AI agent monitoring and auditing project | 🔄 In progress |
 
 ---
 
@@ -103,7 +90,7 @@ That's the problem space I want to work in.
 
 ## 🏆 Recognition
 
-- 🥇 **Most Novel & Creative Award** — Adversarial Robustness Framework for Vision Transformers (CSE-5360, Prof. Sihong He, Spring 2026)
+- 🥇 **Most Novel & Creative Award** — Adversarial Robustness Framework for Vision Transformers (advanced AI class, UTA)
 - 📰 **IEEE Published Researcher** — Deep Learning for Urban Health Prediction, I2CT 2024
 
 ---
@@ -122,13 +109,13 @@ That's the problem space I want to work in.
 ## 🎓 Education
 
 - 🎓 **M.S. Data Science** — University of Texas at Arlington *(Jan 2025 – Dec 2026)*
-- 🎓 **B.E. Information Technology** — Don Bosco Institute of Technology, Mumbai University *(2020 – 2024)*
+- 🎓 **B.E. Information Technology (Honors in Data Science)** — Don Bosco Institute of Technology, Mumbai *(2020 – 2024)*
 
 ---
 
 ## 💬 Let's Connect
 
-I'm actively seeking **AI Engineer**, **Forward Deployed Engineer**, **ML Engineer**, **Applied Scientist**, **AI Governance & Safety Engineering** roles for **Fall 2026**.
+I'm actively seeking **Data Analyst**, **Analytics Engineer**, **Data Engineer**, **BI Analyst**, and **Applied AI Engineer** roles for Fall 2026.
 Open to internships, co-ops, and contract roles. F-1 student with CPT/OPT authorization.
 
 📧 allenjoshua1217@gmail.com | 📍 Arlington, TX | 🌐 [Portfolio](https://allenjoshua16.github.io/portfolio)
