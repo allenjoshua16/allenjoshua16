@@ -2,7 +2,7 @@
 
 ### Data Analyst · Analytics Engineer · Applied AI | M.S. Data Science @ UTA
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/allen-joshua-264983252)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/allen-joshua-selvaraj/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-1F3864?style=flat&logo=github&logoColor=white)](https://allenjoshua16.github.io/portfolio)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white)](mailto:allenjoshua1217@gmail.com)
 
